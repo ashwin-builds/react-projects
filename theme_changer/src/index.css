@@ -1,0 +1,43 @@
+:root{
+  --background-color: white;
+  --font-color: black;
+  --button-background: black;
+  --button-hover-background: rgb(21, 6, 104);
+  --button-text: white;
+}
+
+[data-theme='dark']{
+  --background-color: black;
+  --font-color: white;
+  --button-background: white;
+  --button-hover-background: rgb(235, 191, 191);
+  --button-text: black;
+}
+
+body{
+  font-family: monospace;
+  margin: 0;
+  padding: 0;
+  transition: all 0.5s;
+}
+.container{
+  height: 100vh;
+  width: 100vw;
+  background-color: var(--background-color);
+  padding: 20px;
+}
+p{
+  color: var(--font-color)
+}
+button{
+  font-family: monospace;
+  padding: 5px;
+  border-radius: 5px;
+  background-color: var(--button-background);
+  color: var(--button-text);
+  transition: background-color ease 0.2s;
+  cursor: pointer;
+}
+button:hover{
+  background-color: var(--button-hover-background);
+}

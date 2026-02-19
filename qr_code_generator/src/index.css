@@ -1,0 +1,42 @@
+body{
+  background-color: black;
+  font-family: monospace;
+}
+
+.container{
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+}
+
+.generate{
+  margin: 5px;
+}
+
+.qrcode{
+  border: 2px white solid;
+  border-radius: 10px;
+  margin: 5px;
+}
+
+input{
+  border: 3px rgb(156, 226, 156) solid;
+  padding: 5px;
+  margin: 5px;
+  border-radius: 10px;
+  background-color: aliceblue;
+}
+
+button{
+  padding: 5px;
+  border: rgb(226, 162, 162) solid 2px;
+  border-radius: 5px;
+  background-color: rgb(226, 173, 226);
+  transition: 0.2s ease background-color;
+  cursor: pointer;
+}
+
+button:hover{
+  background-color: rgb(148, 122, 219);
+}
